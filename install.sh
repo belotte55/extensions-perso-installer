@@ -47,7 +47,7 @@ DEBUG="${PERSO_EXT_DEBUG:-}"   # PERSO_EXT_DEBUG=1 : affiche pourquoi la fenêtr
 # Renommer un dossier = l'extension change d'identité dans Chrome (nouvel ID, réglages remis à
 # zéro) : garder l'ancien nom en 3e colonne pour que retire_old() neutralise l'ancienne copie.
 EXTS="
-belotte55/github-overloads|Mes repos GitHub|
+belotte55/chrome-extension-github-overloads|Mes repos GitHub|
 "
 
 TMP="$(mktemp -d)"
